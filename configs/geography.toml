@@ -1,0 +1,14 @@
+name = "geography"
+tasks = ["ACSIncome"]
+seeds = [13, 29, 47]
+sample_size = 8000
+bootstrap = 120
+models = ["logistic"]
+methods = ["erm"]
+
+[source]
+state = "CA"
+year = 2018
+
+[targets]
+geographic = ["MI", "TX", "NY", "FL"]

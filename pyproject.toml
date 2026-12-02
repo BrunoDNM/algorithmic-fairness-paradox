@@ -1,0 +1,31 @@
+[project]
+name = "fairness-paradox"
+version = "0.1.0"
+description = "ACS fairness under geographic, temporal, and controlled distribution shift"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "folktables==0.0.12",
+    "fairlearn==0.13.0",
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+    "scipy==1.15.3",
+    "scikit-learn==1.7.2",
+    "pyarrow==21.0.0",
+    "joblib==1.5.2",
+    "threadpoolctl==3.6.0",
+    "matplotlib==3.10.7",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit==1.51.0", "plotly==6.4.0"]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+fairness-paradox = "fairness_paradox.cli:main"
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,16 @@
+name = "light"
+tasks = ["ACSIncome", "ACSEmployment"]
+seeds = [13, 29, 47]
+sample_size = 12000
+bootstrap = 150
+models = ["logistic", "forest", "hist", "mlp"]
+methods = ["erm", "reweight", "expgrad", "threshold", "group_dro"]
+stress_levels = [0.5, 1.0, 2.0]
+
+[source]
+state = "CA"
+year = 2018
+
+[targets]
+geographic = ["MI", "TX", "NY", "FL"]
+temporal = [2019, 2021]

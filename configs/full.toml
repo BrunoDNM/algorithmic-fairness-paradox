@@ -1,0 +1,19 @@
+name = "full"
+tasks = ["ACSIncome", "ACSEmployment"]
+seeds = [13, 29, 47, 61, 83]
+sample_size = 40000
+bootstrap = 500
+survey_replicates = true
+models = ["logistic", "forest", "hist", "mlp"]
+methods = ["erm", "reweight", "expgrad", "threshold", "group_dro", "safr", "safr_stationary", "safr_uniform"]
+stress_levels = [0.25, 0.5, 1.0, 2.0]
+
+[source]
+state = "CA"
+year = 2018
+
+[targets]
+geographic = ["MI", "TX", "NY", "FL", "WA", "GA", "IL", "PA"]
+temporal = [2019, 2021, 2022]
+heldout_states = ["WA", "GA", "IL", "PA"]
+heldout_years = [2022]
