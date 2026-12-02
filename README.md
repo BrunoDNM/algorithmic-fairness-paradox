@@ -22,3 +22,5 @@ uv run --locked --extra dashboard streamlit run dashboard/app.py --server.addres
 ```
 
 See the [technical guide](TECHNICAL.md), [scientific report](reports/scientific_report.md), and [limitations](reports/limitations.md).
+
+The project code is available under the [MIT License](LICENSE).

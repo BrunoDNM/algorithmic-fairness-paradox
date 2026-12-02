@@ -19,4 +19,4 @@ uv run --locked fairness-paradox run --config configs/full.toml --download --out
 uv run --locked fairness-paradox figures --run runs/full --out runs/full/figures
 ```
 
-The release includes aggregate metrics, intervals, domain and shift evidence, and figures. The detailed subgroup count tables include unstable small cells and stay out of the public archive. The dashboard can show those tables for a local run. Source microdata and fitted checkpoints are acquired or produced locally. Use the Census attribution and source documentation for ACS and the [literature review](reports/literature_review.md) for Folktables. The project code license is pending.
+The release includes aggregate metrics, intervals, domain and shift evidence, and figures. The detailed subgroup count tables include unstable small cells and stay out of the public archive. The dashboard can show those tables for a local run. Source microdata and fitted checkpoints are acquired or produced locally. Use the Census attribution and source documentation for ACS and the [literature review](reports/literature_review.md) for Folktables. The project code is available under the [MIT License](LICENSE).
